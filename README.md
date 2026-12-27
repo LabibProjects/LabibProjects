@@ -18,5 +18,5 @@ An ESP32 field tracker that sends live data over MQTT.
  
 [labibwork.com](https://labibwork.com) | [LinkedIn](https://bd.linkedin.com/in/l-m-mahir-labib) | [Play Snake](https://labibprojects.github.io/LabibProjects/game.html)
  
-![Contribution graph](https://raw.githubusercontent.com/LabibProjects/LabibProjects/output/snake.svg)
+![Snake animation](https://raw.githubusercontent.com/LabibProjects/LabibProjects/output/github-contribution-grid-snake-dark.svg)
  
