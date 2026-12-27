@@ -1,6 +1,16 @@
-[# L.M. Mahir Labib](https://labibwork.com/) 
 
-I build web apps, machine learning tools and robots.
+<div align="center">
+
+# L. M. Mahir Labib
+
+[![Website](https://img.shields.io/badge/Website-labibwork.com-18181B?style=flat-square)](https://labibwork.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://bd.linkedin.com/in/l-m-mahir-labib)
+
+**Computer Science & Data Science | Software Development | AI | Robotics**
+
+I build web applications, experiment with machine learning, and develop robotics projects.
+
+</div>
  
 ## Working on
 An ESP32 field tracker that sends live data over MQTT.
